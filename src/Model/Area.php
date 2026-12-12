@@ -91,7 +91,7 @@ class Area extends Base
 
         $aFields['widget_data']
             ->setLabel('Widgets')
-            ->setFieldset('Content')
+            ->setTab('Content')
             ->setTip('Rendered wherever this area is included.');
 
         return $aFields;
